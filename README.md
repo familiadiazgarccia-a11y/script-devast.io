@@ -1,3 +1,4 @@
+(function() { @match        *https://devast.io/})();
 
 class _0xAFA4F5F {
   constructor() {
